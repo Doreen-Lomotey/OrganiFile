@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrganiFile - Revolutionary File Organization Software</title>
+    <link rel="icon" type="image/png" href="folder.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">🗂️ OrganiFile</div>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#benefits">Benefits</a>
+            <!-- <a href="#testimonials">Reviews</a> -->
+            <a href="#faq">FAQ</a>
+            <button class="nav-cta" onclick="openContactModal()">Contact Us</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-video">
+        <div class="hero-content">
+            <div class="hero-badge">🚀 Join 100,000+ satisfied users worldwide</div>
+            <h1>Stop Wasting Hours Organizing Files</h1>
+            <p>OrganiFile Pro automatically sorts, categorizes, and organizes your files in seconds. Powered by AI. Loved by professionals.</p>
+            <div class="hero-buttons">
+                <a class="btn-primary" href="#features" style="text-decoration: none;">Learn More</a>
+                <a class="btn-secondary" href="#benefits" style="text-decoration: none;">Explore Features</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="trust-stats">
+            <div class="trust-stat">
+                <h3>15M+</h3>
+                <p>Files Organized Daily</p>
+            </div>
+            <div class="trust-stat">
+                <h3>98%</h3>
+                <p>Customer Satisfaction</p>
+            </div>
+            <div class="trust-stat">
+                <h3>5 hrs</h3>
+                <p>Saved Per Week</p>
+            </div>
+            <div class="trust-stat">
+                <h3>4.9★</h3>
+                <p>Average Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem/Solution -->
+    <section class="problem-solution">
+        <div class="problem-box">
+            <h2>The Problem We Solve</h2>
+            <p>Does this sound familiar?</p>
+            <ul class="problem-list">
+                <li>Spending hours manually organizing downloads and documents</li>
+                <li>Can't find important files when you need them</li>
+                <li>Desktop cluttered with hundreds of random files</li>
+                <li>Multiple copies of the same file scattered everywhere</li>
+                <li>Missing deadlines because you can't locate documents</li>
+            </ul>
+        </div>
+
+        <div class="solution-box">
+            <h2>The OrganiFile Solution</h2>
+            <p>Transform chaos into order instantly:</p>
+            <ul class="solution-list">
+                <li>AI automatically categorizes and sorts all your files</li>
+                <li>Intelligent search finds any file in seconds</li>
+                <li>Clean, organized folders that make sense</li>
+                <li>Duplicate detection saves storage space</li>
+                <li>Set it once, organized forever with auto-watch</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Features Showcase -->
+    <section class="features-showcase" id="features">
+        <div class="section-header">
+            <h2>Powerful Features</h2>
+            <p>Everything you need to master file organization</p>
+        </div>
+
+        <div class="feature-tabs">
+            <button class="tab-button active" onclick="switchTab(0)">Smart AI</button>
+            <button class="tab-button" onclick="switchTab(1)">Auto Organization</button>
+            <button class="tab-button" onclick="switchTab(2)">Duplicate Finder</button>
+            <button class="tab-button" onclick="switchTab(3)">Analytics</button>
+        </div>
+
+        <div class="tab-content active" id="tab-0">
+            <div class="feature-content">
+                <div class="feature-visual">🤖</div>
+                <div class="feature-text">
+                    <h3>AI-Powered Intelligence</h3>
+                    <p>Our advanced machine learning algorithm understands your files and organizes them perfectly.</p>
+                    <ul>
+                        <li>Learns from your organizational patterns</li>
+                        <li>Categorizes by content, not just file type</li>
+                        <li>Improves accuracy over time</li>
+                        <li>Handles 100+ file formats</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab-1">
+            <div class="feature-content">
+                <div class="feature-visual">⚡</div>
+                <div class="feature-text">
+                    <h3>Automatic Organization</h3>
+                    <p>Set your rules once and let OrganiFile handle everything automatically.</p>
+                    <ul>
+                        <li>Watch folders for new files</li>
+                        <li>Instant auto-categorization</li>
+                        <li>Custom rule builder</li>
+                        <li>Schedule automated cleanups</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab-2">
+            <div class="feature-content">
+                <div class="feature-visual">🔍</div>
+                <div class="feature-text">
+                    <h3>Smart Duplicate Detection</h3>
+                    <p>Find and eliminate duplicate files to free up valuable storage space.</p>
+                    <ul>
+                        <li>Scans entire drive in minutes</li>
+                        <li>Identifies exact and similar duplicates</li>
+                        <li>Safe deletion with backup option</li>
+                        <li>Recover gigabytes of space</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab-3">
+            <div class="feature-content">
+                <div class="feature-visual">📊</div>
+                <div class="feature-text">
+                    <h3>Advanced Analytics</h3>
+                    <p>Visualize your file organization and track improvements over time.</p>
+                    <ul>
+                        <li>Storage usage breakdown</li>
+                        <li>File type distribution charts</li>
+                        <li>Time saved calculator</li>
+                        <li>Organization score tracking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section" id="benefits">
+        <div class="section-header">
+            <h2>Why Choose OrganiFile Pro?</h2>
+            <p>Discover the advantages that set us apart</p>
+        </div>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">⚡</div>
+                <h3>Lightning Fast</h3>
+                <p>Organize thousands of files in seconds, not hours. Our optimized engine processes files at incredible speeds.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🔒</div>
+                <h3>100% Private</h3>
+                <p>All processing happens locally on your device. Your files never leave your computer. Zero cloud dependency.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🎯</div>
+                <h3>Smart & Accurate</h3>
+                <p>Our AI achieves 99% accuracy in file categorization, learning from your preferences over time.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">💰</div>
+                <h3>Save Time & Money</h3>
+                <p>Users save an average of 5 hours per week. That's 260 hours per year you can spend on what matters.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🔄</div>
+                <h3>Set & Forget</h3>
+                <p>Configure once and let automation handle everything. New files are organized automatically as they arrive.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🌍</div>
+                <h3>Cross-Platform</h3>
+                <p>Works seamlessly on Windows, Mac, and Linux. Sync your rules across all your devices effortlessly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <!-- <section class="testimonials" id="testimonials">
+        <div class="section-header" style="color: white;">
+            <h2>What Our Users Say</h2>
+            <p>Real reviews from real people</p>
+        </div>
+
+        <div class="testimonial-slider">
+            <div class="testimonial-card active">
+                <div class="testimonial-text">
+                    "OrganiFile Pro completely transformed my workflow. I went from spending 2 hours a week organizing files to just clicking a button. The AI is scary accurate!"
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👨‍💼</div>
+                    <div>
+                        <strong>James Martinez</strong><br>
+                        <span style="opacity: 0.8;">Project Manager, Tech Corp</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-text">
+                    "As a photographer, I deal with thousands of images. OrganiFile automatically sorts them by date, location, and even recognizes what's in the photo. Game changer!"
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👩‍🎨</div>
+                    <div>
+                        <strong>Emily Chen</strong><br>
+                        <span style="opacity: 0.8;">Professional Photographer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-text">
+                    "The duplicate finder alone saved me 45GB of space! I had no idea I had so many duplicate files. The ROI on this software is insane."
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👨‍💻</div>
+                    <div>
+                        <strong>Alex Thompson</strong><br>
+                        <span style="opacity: 0.8;">Software Developer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-controls">
+            <span class="slider-dot active" onclick="showTestimonial(0)"></span>
+            <span class="slider-dot" onclick="showTestimonial(1)"></span>
+            <span class="slider-dot" onclick="showTestimonial(2)"></span>
+        </div>
+    </section> -->
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+            <p>Everything you need to know</p>
+        </div>
+
+        <div class="faq-container">
+            <div class="faq-item" onclick="toggleFAQ(this)">
+                <div class="faq-question">
+                    How does the AI organize my files?
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    Our AI analyzes file content, metadata, name patterns, and your personal organizational habits to automatically categorize files into intelligent folder structures. It learns over time to better match your preferences.
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleFAQ(this)">
+                <div class="faq-question">
+                    Is my data safe and private?
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    Absolutely! All file processing happens locally on your computer. Your files never leave your device. We use enterprise-grade encryption and don't have access to your data.
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleFAQ(this)">
+                <div class="faq-question">
+                    What operating systems are supported?
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    OrganiFile Pro works on Windows 10/11, macOS 10.14+, and major Linux distributions (Ubuntu, Fedora, Debian). All your organization rules sync across devices.
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleFAQ(this)">
+                <div class="faq-question">
+                    Can I customize the organization rules?
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    Absolutely! You get access to our visual rule builder where you can create custom workflows based on file type, size, date, name patterns, or any combination you want.
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleFAQ(this)">
+                <div class="faq-question">
+                    What if I don't like where a file was organized?
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    Easy! You can manually move files and OrganiFile will learn from your correction. You can also undo any organization action within 30 days, and all changes are logged for your review.
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleFAQ(this)">
+                <div class="faq-question">
+                    How much storage space can I save?
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    Our duplicate finder helps users recover an average of 15-30GB of storage space. The exact amount depends on how many duplicate files you have accumulated over time.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <h2>Ready to Transform Your Digital Life?</h2>
+        <p>Join 100,000+ professionals who've reclaimed their time with OrganiFile Pro</p>
+        
+        <form class="email-capture" onsubmit="captureEmail(event)">
+            <input type="email" class="email-input" placeholder="Enter your email for more information" required id="emailInput">
+            <button type="submit" class="submit-button">Get Information</button>
+        </form>
+
+        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">
+            ✓ Product updates  ✓ Exclusive tips  ✓ Special offers
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h4>OrganiFile Pro</h4>
+                <p style="color: #888; line-height: 1.8;">
+                    The world's most intelligent file organization software. Powered by AI. Loved by professionals.
+                </p>
+                <div class="social-icons">
+                    <div class="social-icon" onclick="showToast('Follow us on Twitter!')">𝕏</div>
+                    <div class="social-icon" onclick="showToast('Connect on LinkedIn!')">in</div>
+                    <div class="social-icon" onclick="showToast('Like us on Facebook!')">f</div>
+                    <div class="social-icon" onclick="showToast('Subscribe on YouTube!')">▶</div>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Product</h4>
+                <ul class="footer-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="javascript:openContactModal()">Download</a></li>
+                    <li><a href="javascript:showToast('Check our changelog!')">What's New</a></li>
+                    <li><a href="javascript:showToast('View our roadmap!')">Roadmap</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="javascript:showToast('Documentation coming soon!')">Documentation</a></li>
+                    <li><a href="javascript:showToast('Tutorials available!')">Tutorials</a></li>
+                    <li><a href="javascript:showToast('Read our blog!')">Blog</a></li>
+                    <li><a href="javascript:openContactModal()">Support</a></li>
+                    <li><a href="javascript:showToast('Join our community!')">Community</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul class="footer-links">
+                    <li><a href="javascript:showToast('Learn about us!')">About Us</a></li>
+                    <li><a href="javascript:showToast('We\'re hiring!')">Careers</a></li>
+                    <li><a href="javascript:openContactModal()">Contact</a></li>
+                    <li><a href="javascript:showToast('Read our privacy policy!')">Privacy Policy</a></li>
+                    <li><a href="javascript:showToast('View terms of service!')">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 OrganiFile Pro. All rights reserved. Made with ❤️ for productivity enthusiasts.</p>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div class="modal" id="contactModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeContactModal()">&times;</span>
+            <h3>Contact Us</h3>
+            <p style="color: #666; margin-bottom: 2rem;">We'd love to hear from you!</p>
+            
+            <form onsubmit="submitContactForm(event)">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" required placeholder="John Doe">
+                </div>
+                
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" required placeholder="john@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea required placeholder="How can we help you?"></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+            
+            <div class="success-message" id="successMessage">
+                ✓ Thank you! We'll get back to you shortly.
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
